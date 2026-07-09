@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="AV Speciality Clinic">
+  <defs>
+    <linearGradient id="avm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3aa8"/>
+      <stop offset="1" stop-color="#122a7a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="6" width="52" height="52" rx="13" fill="url(#avm)"/>
+  <!-- caduceus staff -->
+  <g stroke="#e9f0ff" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M27 16 v30"/>
+    <path d="M19 21 q8 6 16 0"/>
+    <path d="M19 30 q8 6 16 0"/>
+    <path d="M20 39 q7 5 14 0"/>
+  </g>
+  <circle cx="27" cy="14" r="3.2" fill="#4fd08a"/>
+  <text x="66" y="30" font-family="'Poppins',Segoe UI,Arial,sans-serif" font-weight="700" font-size="21" fill="#122a7a" letter-spacing=".3">AV Speciality</text>
+  <text x="66" y="50" font-family="'Poppins',Segoe UI,Arial,sans-serif" font-weight="600" font-size="15" fill="#148f43" letter-spacing="2.4">CLINIC · DIAGNOSTICS</text>
+</svg>

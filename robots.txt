@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avspecialityclinic.in/sitemap.xml
